@@ -2,32 +2,43 @@
 
 [English](README.md) ∙ [Türkçe](docs/README/README_TR.md) ∙ [简体中文](docs/README/README_ZH.md)
 
+[![Status: Archived](https://img.shields.io/badge/status-archived-red.svg)](https://github.com/kerimdemirkaynak/Firefox-Beta-OLED)
 [![Arch: arm64-v8a](https://img.shields.io/badge/arch-arm64__v8a-blue.svg)](https://en.wikipedia.org/wiki/AArch64)
 [![Arch: armeabi-v7a](https://img.shields.io/badge/arch-armeabi__v7a-green.svg)](https://en.wikipedia.org/wiki/ARM_architecture)
 [![Arch: x86_64](https://img.shields.io/badge/arch-x86__64-orange.svg)](https://en.wikipedia.org/wiki/X86-64)
 
 🌐 **[Official Website](https://kerimdemirkaynak.github.io/Firefox-Beta-OLED)**
 
-This project applies a true AMOLED dark mode theme to [Mozilla Firefox Beta](https://play.google.com/store/apps/details?id=org.mozilla.firefox_beta) for Android, addressing the lack of native OLED-friendly (pitch black) dark mode support in the official browser. Inspired by [Ironfox-OLEDDark](https://github.com/ArtikusHG/Ironfox-OLEDDark), this repository provides an automated, always up-to-date patched version of the browser.
+> [!IMPORTANT]
+> **Repository Archived — Official OLED Support Added to Firefox Beta**
+>
+> Mozilla has introduced native OLED (**Darkest**) theme support directly in [Mozilla Firefox Beta](https://play.google.com/store/apps/details?id=org.mozilla.firefox_beta) for Android. Because official support is now built into the browser, automated APK builds have been discontinued and this repository has been archived.
 
-### Features  
-- **Fully Automated Updates:** Automatically fetches the latest Firefox Beta from Mozilla's official FTP servers and builds/releases a new patched APK every 5 days via GitHub Actions.
-- **Multi-Architecture Support:** Provides APKs for `arm64-v8a` (most modern devices), `armeabi-v7a` (older devices), and `x86_64` (emulators/tablets).
-- **Ready to Install (Signed APK):** The released APKs are automatically signed during the build process, meaning you can download and install them directly without any extra signing steps.
-- **True Black Theme:** OLED-optimized true dark (`#000000`) theme for significantly reduced battery consumption on AMOLED displays.
-- **Eye Comfort:** Enhanced visual comfort for late-night browsing and low-light environments.
+### How to Migrate & Enable the Official OLED Theme
+Because the patched APK uses a different signing key than Mozilla's official release, you must uninstall the patched version first to avoid an app signature conflict:
 
-### Why Firefox Beta?  
-While the stable version of Firefox is great, Firefox Beta offers a perfect balance:
-- Early access to the newest engine improvements, performance tweaks, and UI updates before they reach the general public.
-- Highly stable experience that is suitable for a daily driver browser.
-- Seamless compatibility with Mozilla's latest web standards.
-
-### Installation
-1. Go to the [Releases](../../releases) page of this repository.
-2. Download the appropriate `.apk` file for your device's architecture (e.g., `fenix-oled-<version>-arm64-v8a.apk`). *If you are unsure, `arm64-v8a` is the correct choice for almost all modern smartphones.*
-3. Install the APK on your Android device (you may need to enable "Install from unknown sources" in your device settings).
+1. *(Optional)* Back up your bookmarks, tabs, and settings using **Mozilla Account Sync**, then **uninstall the patched Firefox Beta APK** from your device.
+2. Install the official **[Mozilla Firefox Beta](https://play.google.com/store/apps/details?id=org.mozilla.firefox_beta)** from the Google Play Store.
+3. Open **Settings > About Firefox Beta** and tap the Firefox Beta logo **5 times** until the *"Debug menu enabled"* message appears.
+4. Return to **Settings**, open **Secret Settings**, and toggle on **Show OLED Theme option**.
+5. Go to **Settings > Customize > Theme** and select **Darkest**.
 
 ---
 
-*Note: Please ensure you download the correct APK architecture for your specific device to avoid parsing or installation errors.*
+### About This Project (Historical)
+Prior to Mozilla's official implementation, this project applied a true AMOLED dark mode theme (`#000000`) to Mozilla Firefox Beta for Android, addressing the lack of native pitch-black dark mode support in the official browser. Inspired by [Ironfox-OLEDDark](https://github.com/ArtikusHG/Ironfox-OLEDDark), this repository provided an automated, up-to-date patched version of the browser.
+
+#### Former Features
+- **Automated Updates:** Fetched the latest Firefox Beta builds from Mozilla's official FTP servers and released patched APKs every 5 days via GitHub Actions.
+- **Multi-Architecture Support:** Provided APKs for `arm64-v8a` (most modern devices), `armeabi-v7a` (older devices), and `x86_64` (emulators/tablets).
+- **Ready to Install (Signed APK):** Automatically signed released APKs during the build process for direct installation.
+- **True Black Theme:** Applied an OLED-optimized `#000000` palette to reduce battery consumption on AMOLED displays and improve eye comfort in low-light environments.
+
+#### Legacy Installation
+1. Visit the archived [Releases](../../releases) page if you still need an older patched build.
+2. Download the `.apk` matching your device's architecture (e.g., `fenix-oled-<version>-arm64-v8a.apk`).
+3. Install the APK on your Android device (requires enabling *"Install from unknown sources"*).
+
+---
+
+*Note: Existing users are strongly encouraged to switch to the official Google Play release of Firefox Beta to continue receiving security patches and browser updates.*
